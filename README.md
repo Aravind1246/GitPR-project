@@ -8,4 +8,3 @@ Learning topics:
 3. Git commit
 4. Git push
 5. Git Pull Requests
-EOF
